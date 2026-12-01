@@ -1,0 +1,45 @@
+# C++ Basics Lab
+
+**Course:** 1st Year B.Tech – Computer Programming & Data Structures (C++)
+
+**Module:** Environment Setup, C++ Foundations & Version Control Basics
+
+## Compiler and Tools
+
+- Operating System: macOS
+- Compiler: Apple Clang 21.0.0
+- Language Standard: C++17
+- Version Control: Git 2.50.1
+- Code Editor: Visual Studio Code
+
+## Programs Included
+
+| File Name | Concepts Covered |
+|---|---|
+| 01_hello_profile.cpp | Standard Input, Output and Formatting |
+| 02_rectangle_and_swap.cpp | Arithmetic, Typecasting and Swapping |
+| 03_even_odd_and_sign.cpp | Conditional Statements |
+| 04_simple_calculator.cpp | Switch-Case |
+| 05_sum_and_digits.cpp | For Loop, While Loop and Digit Extraction |
+
+## Compilation
+
+Compile each program using:
+
+```bash
+g++ -Wall -Wextra -std=c++17 filename.cpp -o output
+```
+
+Run using:
+
+```bash
+./output
+```
+
+## Testing
+
+All five programs were compiled and tested using sample inputs.
+
+## Author
+
+Pulkit Pallove 
